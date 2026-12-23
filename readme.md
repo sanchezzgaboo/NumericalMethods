@@ -29,6 +29,15 @@ theta'' = -(g / L) * sin(theta)
 | `discretize_func` | Samples a function on a uniform grid |
 | `FTCS` | Forward-time, centered-space scheme for the 1D heat equation |
 
+## Examples
+
+Small independent programs in `examples/`:
+
+| Folder | Content |
+|---|---|
+| `euler_second_order` | Solves `y'' = 5 + 3y - 2y'` with the Euler method and plots it with [Matplot++](https://github.com/alandefreitas/matplotplusplus). It was the start of this repository and has its own CMake file |
+| `float_bits` | Prints the sign, exponent and mantissa bits of a `float` (IEEE 754). It is a single file |
+
 ## Build
 
 Requirements: Windows, Visual Studio 2022 and CMake 3.21 or later. CMake downloads GLFW, Dear ImGui, ImPlot and ImPlot3D.

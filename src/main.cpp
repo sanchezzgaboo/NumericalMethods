@@ -255,21 +255,10 @@ std::vector<Point2D> FTCS(float initial_point, float final_point, float n_steps,
     return sol;
 }
 
-
-
 int main(){
     //init PARAM
     float theta = acos(0.0);
     float omega = 3;
-
-
-    Eigen::Matrix3d A;
-
-    A << 2, 1, 3,
-         2, 4, 4,
-         1, 4, 5;
-
-    std::cout << A << std::endl;
     //INIT GLFW
     if (!glfwInit())
     {
